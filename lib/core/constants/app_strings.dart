@@ -10,7 +10,7 @@ class AppStrings {
   static const String navArchive = 'Arşiv';
 
   // Dashboard
-  static const String spendableLimit = 'Harcanabilir Limit';
+  static const String spendableLimit = 'Bu Ay Harcanan';
   static const String upcomingInstallments = 'Yaklaşan Taksitler';
 
   // Expense

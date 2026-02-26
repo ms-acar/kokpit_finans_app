@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510356835857",
+    "project_id": "kokpitfinans",
+    "storage_bucket": "kokpitfinans.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510356835857:android:d025ab534a57772265abb0",
+        "android_client_info": {
+          "package_name": "com.msacar.kokpitfinans"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzHtT1Ezybf_lq7vQZ6VnYCRIkpQNJIiA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

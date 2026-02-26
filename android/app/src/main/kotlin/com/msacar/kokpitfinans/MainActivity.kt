@@ -1,4 +1,4 @@
-package com.example.kokpit_finans
+package com.msacar.kokpitfinans
 
 import io.flutter.embedding.android.FlutterActivity
 

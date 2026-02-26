@@ -45,5 +45,9 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Fişlerinizi taramak ve OCR işlemi yapmak için kamera erişimine ihtiyaç duyulmaktadır.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Galeriden fiş görseli seçebilmeniz için kütüphane erişimi gereklidir.</string>
 </dict>
 </plist>
